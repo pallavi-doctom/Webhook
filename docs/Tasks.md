@@ -51,8 +51,8 @@ Build the full pipe end-to-end. Three backend services running, queue working, G
 
 - [x] **T-1.2.4 — Scaffold React frontend project**
   - Inputs: Node.js 20.19+ (or 22.12+) and npm installed; project located at `C:\dev\Webhook` (outside OneDrive)
-  - Outputs: `dashboard/` with a Vite + React 18 scaffold running at `localhost:3000` (port set explicitly in `vite.config.js`; Vite's default is 5173)
-  - Classes/Functions: `npm create vite@latest dashboard -- --template react`, `npm install react@18 react-dom@18` (the template installs React 19 by default), `vite.config.js` (`server: { port: 3000 }`), `src/App.jsx`, `npm run dev`
+  - Outputs: `dashboard/` with a Vite + React 19 running at `localhost:3000` (port set explicitly in `vite.config.js`; Vite's default is 5173)
+  - Classes/Functions: `npm create vite@latest dashboard -- --template react`, `vite.config.js` (`server: { port: 3000 }`), `src/App.jsx`, `npm run dev`
 
 **✓ Checkpoint 1.2** — All three Spring Boot projects and the React app (`npm run dev`) open without errors; each Spring Boot main class produces a startup banner and exits cleanly.
 

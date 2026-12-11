@@ -60,7 +60,7 @@ All three services start and stay running on ports 8080/8081/8082. RabbitMQ UI s
 Scaffolded webhook-receiver project with Spring Web, Spring AMQP, Validation, Actuator. Created pom.xml, WebhookReceiverApplication.java, application.properties (port 8080, RabbitMQ localhost:5672). Verified startup banner and clean start on port 8080.
 
 ### T-1.2.4 — 2026-12-09
-Scaffolded React frontend project using Vite + React 18. Created dashboard/ with Vite config port 3000, verified npm run dev launches at http://localhost:3000.
+Scaffolded React frontend project using Vite + React 19. Created dashboard/ with Vite config port 3000, verified npm run dev launches at http://localhost:3000.
 
 ### T-1.3.1 — 2026-12-10
 Started RabbitMQ Docker container (rabbitmq:3-management) mapped on ports 5672/15672. Management UI verified accessible at localhost:15672 with guest/guest credentials.
